@@ -1,6 +1,7 @@
 # groupgodown
 
 Whatsapp group application
+Final application for Sangli Client 
 
 ## Getting Started
 
